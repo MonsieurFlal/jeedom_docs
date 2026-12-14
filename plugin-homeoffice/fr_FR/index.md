@@ -164,5 +164,5 @@ avec des capteurs et règles adaptés : l'absence de télétravail ne signifie p
 l'absence des occupants. Le plugin ne synchronise pas d'événements vers
 l'agenda, ne gère pas les récurrences et ne déduit pas la présence physique.
 
-Consultez le [changelog bêta](changelog_beta) et le
+Consultez le [changelog beta](changelog_beta) et le
 [changelog stable](changelog).

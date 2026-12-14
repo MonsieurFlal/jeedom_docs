@@ -1,9 +1,9 @@
 ---
-title: Changelog bêta — Home Office
+title: Changelog beta — Home Office
 permalink: /plugin-homeoffice/fr_FR/changelog_beta
 ---
 
-# Changelog bêta — Home Office
+# Changelog beta — Home Office
 
 ## 14 décembre 2026 — Interface et agenda iCal
 
@@ -16,7 +16,7 @@ permalink: /plugin-homeoffice/fr_FR/changelog_beta
   l'URL ni les mots-clés ; les agendas existants avec URL restent activés.
 - Un champ de mots-clés vide désactive la détection iCal du statut concerné.
 
-## Première version bêta
+## Première version beta
 
 - Plugin Télétravail / Home Office pour Jeedom 4.4 et supérieur.
 - Équipements Personne avec planning hebdomadaire, statuts du jour et du
