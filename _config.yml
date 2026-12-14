@@ -1,0 +1,12 @@
+title: Documentation des plugins Jeedom
+description: Guides d'installation, de configuration et d'utilisation des plugins Jeedom.
+url: https://monsieurflal.github.io
+baseurl: /jeedom_docs
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+  - jekyll-remote-theme
+github:
+  is_project_page: false
+markdown: kramdown
+kramdown:
+  input: GFM
