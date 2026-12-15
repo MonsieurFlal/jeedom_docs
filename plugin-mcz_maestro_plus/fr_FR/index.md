@@ -4,11 +4,6 @@ title: MCZ Maestro+ pour Jeedom
 
 # MCZ Maestro+ pour Jeedom
 
-Ce guide accompagne l’installation et l’utilisation du plugin, étape par étape.
-Il s’adresse aussi aux personnes qui découvrent Jeedom.
-
-[Voir le changelog](changelog)
-
 ## À quoi sert ce plugin ?
 
 Le plugin relie Jeedom au compte utilisé dans l’application **MCZ Maestro+**.
