@@ -5,14 +5,23 @@ permalink: /plugin-mcz_maestro_plus/en_US/changelog_beta
 
 # Beta changelog — MCZ Maestro+
 
-## Beta updates after stable version 1.0.0
+## Beta changes after stable 1.0.0
 
-- Added fan-speed control when supported by the stove model. The command uses
-  a 0–5 slider and follows model restrictions; the special `auto` and `silent`
+## 1.0.2 — beta version
+
+- Removed alarm acknowledgment from Jeedom in favor of physical user
+  intervention (better safe than sorry...)
+- Fixed the "off" button not working (it was a pulse...)
+- Added stove pellet level... needs testing!
+
+## 1.0.1 — beta version
+
+- Added fan speed control when supported by the stove model. The command uses
+  a 0 to 5 slider; model restrictions apply, and special `auto` and `silent`
   modes are not offered.
 
-## 1.0.0 — stable release
+## 1.0.0 — stable version
 
-See the [stable changelog](changelog) for the contents of stable version 1.0.0.
-The fan-speed control described above is a beta-branch update and is not part
-of that stable release.
+Stable 1.0.0 and its changelog are detailed in the
+[stable changelog](changelog). The fan speed control described above is a beta
+branch change and is not part of this stable release.

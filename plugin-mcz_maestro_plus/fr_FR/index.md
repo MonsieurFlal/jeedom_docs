@@ -127,7 +127,7 @@ créer les actions suivantes :
 | **Activer / Désactiver le programmateur** | Activer ou désactiver le calendrier déjà réglé dans l’application MCZ |
 | **Modifier la température T1 / T2** | Régler les températures d’abaissement et de confort du programmateur |
 | **Modifier la puissance manuelle** | Choisir un niveau de puissance si le poêle le permet |
-| **Acquitter l’alarme** | Envoyer la commande d’acquittement au poêle |
+| **Niveau de pellets** | Envoyer l'info du niveau de pellets (à tester)' |
 | **Synchroniser la date et l’heure** | Envoyer au poêle l’heure de Jeedom |
 
 Les boutons d’allumage et d’arrêt sont des commandes distinctes. Choisissez

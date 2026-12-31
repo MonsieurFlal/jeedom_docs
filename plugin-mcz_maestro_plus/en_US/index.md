@@ -127,7 +127,7 @@ create these actions:
 | **Enable / Disable timer** | Enable or disable the schedule already configured in the MCZ app |
 | **Change T1 / T2 temperature** | Set the timer's reduced and comfort temperatures |
 | **Change manual power** | Choose a power level if supported by the stove |
-| **Acknowledge alarm** | Send the alarm acknowledgement command to the stove |
+| **Pellet level** | Send pellet level info (to be tested) |
 | **Synchronize date and time** | Send Jeedom's time to the stove |
 
 The turn-on and turn-off buttons are separate commands. Choose the action you
